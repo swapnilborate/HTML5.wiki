@@ -29,3 +29,5 @@ user-scalable
 User-scalable assigned to 1.0 means the website is allowing the user to zoom in or zoom out.
 
 But if you assign it to user-scalable=no, it means the website is not allowing the user to zoom in or zoom out.
+
+![abc](https://i.stack.imgur.com/bAzG0.png)
